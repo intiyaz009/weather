@@ -1,0 +1,42 @@
+
+
+#main{
+    height: 80vh;
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+    justify-content: center;
+    row-gap: 25px;
+    border: 3px solid black;
+    
+}
+
+h1{
+    background: linear-gradient(rgb(221, 82, 7), rgb(251, 255, 0)) ;
+    background-clip: text;
+    color: transparent;
+}
+
+#inp{
+    width: 210px;
+    height: 30px;
+    border-radius: 10px;
+    font-size: 15px;
+    border: 2px solid brown;
+    outline: none;
+    padding-left: 45px;
+}
+
+button{
+    height: 25px;
+    width: 150px;
+    font-weight: 650;
+    border-radius: 20px;
+    background: linear-gradient(to top left, red, blue) ;
+    color: aqua;
+
+}
+
+p{
+    text-decoration: underline;
+}
